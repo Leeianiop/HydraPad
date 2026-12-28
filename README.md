@@ -61,7 +61,7 @@ PlatformIO:
  
 Arduino IDE:
 1. Install the libraries **Adafruit SSD1306** and **Adafruit GFX Library**.
-2. Set Board to **XIAO_ESP32S3**, **USB CDC On Boot: Enabled**, **PSRAM: OPI PSRAM**.
+2. Set the board to **XIAO_ESP32S3**,
 3. Upload.
  
 **2. Install the laptop dependencies**
@@ -84,14 +84,14 @@ python water_detector.py
 python water_detector.py --port COM6
 ```
  
-Close every serial monitor first, because only one program can hold the port.
+Change COM6 to whatever port you are plugging your Xiao into 
  
 ## First run: calibration
  
-Calibration starts automatically the first time.
+Calibration starts the first time automatically.
  
-1. **Step 1, act normal (about 6 s):** talk and move around, but don't drink.
-2. **Step 2, drink (up to 8 s):** a 5-second countdown, then **CALIBRATING - DRINK NOW**. Take 2 to 3 sips and press **SPACE** to finish early.
+1. **Step 1, act normal (about 5 s):** talk and move around, but don't drink. (I put my hand on my face which helps with the accuracy) 
+2. **Step 2, drink (up to 8 s):** a 5-second countdown, then **CALIBRATING - DRINK NOW**. Take 2-3 sips, then press **SPACE** to finish early.
 3. The frames are saved to `water_frames.npz`, and a few example photos to `calibration_samples/`. Later runs skip calibration.
  
 Press **c** in the window or run with `--recalibrate` to calibrate again.
@@ -142,18 +142,5 @@ Press **c** in the window or run with `--recalibrate` to calibrate again.
  
 Firmware settings are the named constants at the top of `xiao_s3_hydrapad.ino`: drain speed, ml per sip, daily goal, minimum droplets, alarm timing and alarm volume.
  
-## Things to look out for
- 
-- **Calibrate where you'll sit.** Matching is sensitive to camera position, lighting and background. If you move the camera, recalibrate.
-- **The COM port can change** after every upload or replug. Run the script with no arguments to see the current list.
-- **ml numbers are estimates.** The camera can't measure volume, so each sip counts as 30 ml.
-- **No `Serial.print` in the firmware.** The same USB port carries the binary camera stream.
-- **Hydration level starts at 6 droplets** at power-up. Total ml and sips are saved in flash until you reset them with S4. There is no clock, so "today" means "since the last reset".
-- **The alarm is very loud.** Lower `ALARM_AMPLITUDE` in the firmware if needed.
-- **The amp's GAIN pin is wired to 5V**, which is its quietest setting. For a louder siren use a 100 kΩ resistor from GAIN to GND.
-- **Check the schematic:** the speaker footprint is a battery holder, and the amp's Speaker+ / Speaker- pins have blank numbers.
-- **The OLED shares GPIO8 and GPIO9** with the Sense board's microSD slot. Don't use the SD card with this wiring.
-- **OLED address** is auto-detected between 0x3C and 0x3D.
-
 # Stay Hydrated!
 I lowk drank a lot of water to test out the detection model, so yes I'm so bloated rn 
