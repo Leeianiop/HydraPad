@@ -35,18 +35,18 @@ It's just the OLED, 4 keys, and the amp wired to the Xiao
 Print all parts out  
 To assemble, you will need M3 screws x 25mm, M3 x 10mm and M3 nuts    
 ## 1.  Assemble the PCB to the base   
-    screw in the 4 screws as pointed to by the red arrows and lock 4 nuts in the bottom 
-    ![TeamsCup](imagestc/6.png)   
+Screw in the 4 screws as pointed to by the red arrows and lock 4 nuts in the bottom 
+![TeamsCup](imagestc/6.png)   
 ## 2.  Place the Left and right clips in the sticks  
-    ![TeamsCup](imagestc/3.png)   
+![TeamsCup](imagestc/3.png)   
 ## 3. Screw M3x25mm screws from the bottom to the top 
-    ![TeamsCup](img/4.png)   
+   ![TeamsCup](img/4.png)   
 ## 4. Lock the nuts on the top, and after you clip it to your laptop, tighten the nuts to lock the clips up  
-    ![TeamsCup](img/5.png)
+   ![TeamsCup](img/5.png)
 ## 5. Now take the Lid and put the speaker wire through its hole and screw it to the Amp's terminal block
-    ![TeamsCup](img/1.png) 
+   ![TeamsCup](img/1.png) 
 ## 6. Screw in the lid with M3 screws
-    ![TeamsCup](img/2.png)  
+   ![TeamsCup](img/2.png)  
 That's all; check the STEP File for the full design  
 
 # Code  
