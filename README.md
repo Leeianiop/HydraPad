@@ -1,4 +1,4 @@
-![TeamsCup](img/10.png)   
+#![TeamsCup](img/10.png)   
 # HydraPad
 ## A Hackpad that detects if you drank water  
 ## Screams at you if you don't  
