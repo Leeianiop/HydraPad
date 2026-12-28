@@ -19,8 +19,8 @@ I'm severely dehydrated every day :( and my water bottle is rarely refilled, so 
 10. PCB - For connecting the components
     
 # PCB 
-![TeamsCup](imagestc/9.png)   
-![TeamsCup](imagestc/8.png)   
+![TeamsCup](img/9.png)   
+![TeamsCup](img/8.png)   
 ## Solder components in as shown ( Beware of the orientation )
 - Xiaos3
 - OLED Display 0.42
