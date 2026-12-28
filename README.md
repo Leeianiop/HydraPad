@@ -28,7 +28,7 @@ I'm severely dehydrated every day :( and my water bottle is rarely refilled, so 
 - 4 Keys  
 
 # Schematics
-![TeamsCup](imagestc/11.png)   
+![TeamsCup](img/11.png)   
 It's just the OLED, 4 keys, and the amp wired to the Xiao 
 
 # CAD 
@@ -40,13 +40,13 @@ To assemble, you will need M3 screws x 25mm, M3 x 10mm and M3 nuts
 ## 2.  Place the Left and right clips in the sticks  
     ![TeamsCup](imagestc/3.png)   
 ## 3. Screw M3x25mm screws from the bottom to the top 
-   ![TeamsCup](imagestc/4.png)   
+    ![TeamsCup](img/4.png)   
 ## 4. Lock the nuts on the top, and after you clip it to your laptop, tighten the nuts to lock the clips up  
-   ![TeamsCup](imagestc/5.png)
+    ![TeamsCup](img/5.png)
 ## 5. Now take the Lid and put the speaker wire through its hole and screw it to the Amp's terminal block
-   ![TeamsCup](imagestc/1.png) 
+    ![TeamsCup](img/1.png) 
 ## 6. Screw in the lid with M3 screws
-   ![TeamsCup](imagestc/2.png)  
+    ![TeamsCup](img/2.png)  
 That's all; check the STEP File for the full design  
 
 # Code  
