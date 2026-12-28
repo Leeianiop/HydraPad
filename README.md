@@ -25,35 +25,29 @@ I'm severely dehydrated every day :( and my water bottle is rarely refilled, so 
 - Xiaos3
 - OLED Display 0.42
 - MAX98357AMP
-- 4 Keys
-![TeamsCup](imagestc/11.png)  
-Solder the Pin headers and place the components on it like so; you can reference the schematic 
-
-  
-Then connect the 7.4v battery to the LM2596's buck and step down to 5V,  
-Solder into the big holes (Thick wires recommended). Make sure the Positive is soldered to the + sign on the board   
-![TeamsCup](imagestc/12.png) 
+- 4 Keys  
 
 # Schematics
-It's just a wired-up SD card reader and amplifier to the Xiao on one side  
-and the other trophy carries the buck and power source as well as another amplifier for its own speaker  
+![TeamsCup](imagestc/11.png)   
+It's just the OLED, 4 keys, and the amp wired to the Xiao 
 
 # CAD 
-To assemble, you will need M3 screws x60mm and m3 nuts    
-1.  Assemble from the inner ring first towards the outside   
-    screw in the screws as pointed to by the red arrows and place nuts in the yellow-highlighted area   
-    ![TeamsCup](imagestc/2.png)   
-2.  Assemble the outer ring   
+Print all parts out  
+To assemble, you will need M3 screws x 25mm, M3 x 10mm and M3 nuts    
+## 1.  Assemble the PCB to the base   
+    screw in the 4 screws as pointed to by the red arrows and lock 4 nuts in the bottom 
+    ![TeamsCup](imagestc/6.png)   
+## 2.  Place the Left and right clips in the sticks  
     ![TeamsCup](imagestc/3.png)   
-3. Screw the ring down to the stand depending on if u wanna set it down  
+## 3. Screw M3x25mm screws from the bottom to the top 
    ![TeamsCup](imagestc/4.png)   
-4. Place the PCB at the bottom and both speakers at the side
-5. The battery gets placed in the right stand slot, and mount the Buck on top of the Battery as so    
-   ![TeamsCup](imagestc/8.png) 
-6. Screw in the speaker wire to the amplifiers as shown  
-   ![TeamsCup](imagestc/11.png)  
-8. Screw in the bottom lid, and you're done  
-Check the STEP file for the final design    
+## 4. Lock the nuts on the top, and after you clip it to your laptop, tighten the nuts to lock the clips up  
+   ![TeamsCup](imagestc/5.png)
+## 5. Now take the Lid and put the speaker wire through its hole and screw it to the Amp's terminal block
+   ![TeamsCup](imagestc/1.png) 
+## 6. Screw in the lid with M3 screws
+   ![TeamsCup](imagestc/2.png)  
+That's all; check the STEP File for the full design  
 
 # Code  
 The code is located in TeamsCupINO; it's an IDE file  
