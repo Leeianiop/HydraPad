@@ -86,7 +86,7 @@ python water_detector.py --port COM6
  
 Change COM6 to whatever port you are plugging your Xiao into 
  
-## First run: calibration
+## How to run
  
 Calibration starts the first time automatically.
  
